@@ -1,0 +1,4 @@
+{
+    "command": "PORT=<port> HOST=<host> BROWSER=none npm start",
+    "working_directory": "/home/kavia/workspace/code-generation/sri-lanka-marketing-agency-website-7004-39625/agency_website_frontend"
+}
